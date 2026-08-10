@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+*.log
+deploy_payload.json
+build_deploy_payload.js
+server.js
+.vercel
